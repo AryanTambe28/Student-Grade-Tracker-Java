@@ -1,0 +1,19 @@
+Enter number of students: 2
+
+Enter details of Student 1
+Name: Aryan
+Grade: 85
+
+Enter details of Student 2
+Name: Rahul
+Grade: 90
+
+========= STUDENT SUMMARY REPORT =========
+Name        Grade
+-----------------------------------
+Aryan       85.0
+Rahul       90.0
+-----------------------------------
+Average Score : 87.5
+Highest Score : 90.0
+Lowest Score  : 85.0
